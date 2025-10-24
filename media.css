@@ -1,0 +1,26 @@
+.channel-picture {
+    display: inline block;
+    width: 50px;    
+}
+
+.video-info {
+    display: inline block;
+    margin-left: 10px;
+}
+
+.video-title {
+    font-family: arial;
+    font-size: 18px;
+}
+
+.video-author {
+    font-family: arial;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.video-stats {
+    font-family: arial;
+    font-size: 14px;
+}
+
