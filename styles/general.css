@@ -1,0 +1,16 @@
+p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+body {
+    /*this styles will be inherited*/
+    margin: 0;
+    padding-top: 80px;
+    margin-bottom: 1000px;
+    padding-left: 110px;
+    padding-right: 24px;
+    background-color: rgb(248, 245, 245);
+    font-family: Roboto, Arial;
+
+}

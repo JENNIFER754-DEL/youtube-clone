@@ -1,0 +1,102 @@
+.sidebar {
+    position: fixed;
+    bottom: 0px;
+    left: 0px;
+    top: 45px;
+    background-color: white;
+    width: 115px;
+    z-index: 120;
+    padding: 10px 10px;
+    padding-top: 25px;
+    display: flex;
+    flex-direction: column;    
+}
+
+.sidebar-link {
+    height: 106px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    cursor: pointer;
+    flex-direction: row;
+    gap: 10px;
+    width: 100%;
+    padding: 0px 5px 0px;
+    margin-bottom: 5px;
+ 
+}
+
+.sidebar-link:hover {
+    background-color: rgb(241, 241, 241);
+    
+}
+
+.sidebar-link img {
+    height: 15px;
+    width: 15px;
+    flex-shrink: 0;
+    margin-right: 10px;
+
+}
+
+.sidebar-link div {
+    display: flex;
+    font-size: 13px;
+    font-weight: 450;  
+    flex-basis: 150px; 
+    white-space: nowrap; 
+    padding-right: 5px;
+
+
+}
+
+@media (max-width: 1400px) {
+    .sidebar {
+       top: 45px;
+       width: 115px;
+    }    
+    .sidebar-link {
+        flex-direction: row;
+    }
+}
+
+
+@media (max-width: 1200px) {
+    .sidebar {
+       top: 45px;
+       width: 115px;
+    }
+
+    .sidebar-link {
+        flex-direction: row;
+    }
+}    
+
+@media (max-width: 900px) {
+    .sidebar {
+       top: 45px;
+       width: 80px;
+       padding: 0px 20px;       
+    }
+
+    .sidebar-link {
+        flex-direction: column;
+    }
+ }
+
+@media (max-width: 600px) {
+    .sidebar {
+        width: 60px;
+        padding: 30px 20px;
+    }
+
+    .sidebar-link {
+        flex-direction: column;        
+    }    
+ }
+
+
+
+
+    

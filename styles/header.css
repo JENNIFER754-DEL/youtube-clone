@@ -1,0 +1,321 @@
+.header {
+    height: 55px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    background-color: white;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(230, 229, 229); 
+    z-index: 100;   
+}
+
+.left-section {
+    
+    width: 150px;
+    display: flex;
+    align-items: center;
+
+}
+
+.humberger-menu {
+    height: 50px;
+    
+    margin-left: 24px;
+    margin-right: px;
+    
+}
+
+.youtube-logo{
+    height: 40px;
+    width: 100px;
+    object-fit: cover;
+}
+
+.middle-section {
+    display: flex;
+    align-items: center;
+    flex: 1 1;
+    min-width: 100px;
+    margin-left: 70px;
+    margin-right: 40px;
+    max-width: 500px;
+    
+}
+
+.search-bar {
+    flex: 1 1 auto;
+    min-width: 30px;
+    height: 26px;
+    font-size: 16px;
+    padding-left: 10px;
+    border: 1px solid  rgb(190, 187, 187);
+    box-shadow: inset 1px 1px 3px rgb(214, 212, 212);
+}
+
+.search-bar::placeholder {
+    font-family: Roboto, Arial;
+    font-size: 15px;
+    
+}
+
+.search-bar:focus {
+  outline: none;
+  border-color: rgb(190, 187, 187);
+  box-shadow: inset 1px 1px 3px rgb(214, 212, 212);
+}
+
+
+
+.search-button {   
+    height: 30px;
+    width: 60px;
+    background-color: rgb(243, 238, 238);
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border: 1px;
+    border-style: solid;
+    border-color:  rgb(190, 187, 187) ;
+    margin-left: -1px;
+    margin-right: 10px;
+    flex-shrink: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search-button .tool-tip {
+    position: absolute;
+    bottom: -32px;
+    right: -4;
+    left: 3;
+    background-color: rgba(56, 53, 53, 0.63);
+    color: white;
+    font-size: 12px;
+    padding-left: 1px;
+    padding-right: 1px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    border-radius: 4px;
+    transition: opacity 0.15s;
+    opacity: 0;
+    pointer-events: none;
+    width: 40px;
+
+}
+
+.search-button:hover .tool-tip {
+    opacity: 0.8;
+    
+
+}
+
+.voice-button {
+    height: 36px;
+    width: 36px;
+    background-color: rgb(243, 238, 238);
+    border: 1px;
+    padding-top: 9px;
+    border-radius: 18px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.voice-button .tool-tip {
+    position: absolute;
+    bottom: -27px;
+    right: 0;
+    left: 0;
+    background-color: rgba(56, 53, 53, 0.63);
+    color: white;
+    font-size: 12px;
+    padding-left: 1px;
+    padding-right: 1px;
+    padding-top: 2px;
+    padding-bottom: 1px;
+    border-radius: 4px;
+    transition: opacity 0.15s;
+    opacity: 0;
+    pointer-events: none;
+    white-space: nowrap;
+    width: 69px;
+    
+    
+}
+
+.voice-button:hover .tool-tip {
+    opacity: 0.8;
+    
+
+}
+
+.search-icon {
+    height: 18px;
+
+    
+}
+
+.voice-search-button {
+    height: 18px;
+    padding-bottom: 10px;
+    border-radius: 13px;
+}
+
+.right-section { 
+    width: 180px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between; 
+    align-items: center;
+    margin-right: 40px;
+    flex-shrink: 0;
+    
+}
+
+.create-icon {
+    position: relative;
+}
+
+.create-icon .tool-tip {
+    position: absolute;
+    bottom: -24px;
+    right: 0;
+    left: 0;
+    background-color: rgba(56, 53, 53, 0.63);
+    color: white;
+    font-size: 12px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 2px;
+    padding-bottom: 1px;
+    border-radius: 4px;
+    transition: opacity 0.15s;
+    opacity: 0;
+    pointer-events: none;
+
+    text-align: center;
+    
+}
+
+.create-icon:hover .tool-tip {
+    opacity: 0.8;
+    
+}
+
+
+
+.adding-icon {
+    height: 40px;
+    width: 40px;
+    
+}
+
+.grid {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.grid .tool-tip {
+    position: absolute;
+    bottom: -31px;
+    right: 0;
+    left: 0;
+    background-color: rgba(56, 53, 53, 0.63);
+    color: white;
+    font-size: 12px;
+    padding-left: 2px;
+    padding-right: 2px;
+    padding-top: 1px;
+    padding-bottom: 2px;
+    border-radius: 4px;
+    transition: opacity 0.15s;
+    opacity: 0;
+    pointer-events: none;
+    text-align: center;
+    width: 27px;
+    
+}
+
+.grid:hover .tool-tip {
+    opacity: 0.8;
+    
+}
+
+.grid-icon {
+    height: 25px;
+    width: 25px;
+
+}
+
+.notification-icon {
+    height: 32px;
+    width: 32px;
+        
+}
+
+.notification-icon-container {
+    position: relative;
+}
+
+.notification-icon-container .tool-tip {
+    position: absolute;
+    bottom: -27px;
+    right: 0;
+    left: 0;
+    background-color: rgba(56, 53, 53, 0.63);
+    color: white;
+    font-size: 12px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 2px;
+    padding-bottom: 1px;
+    border-radius: 4px;
+    transition: opacity 0.15s;
+    opacity: 0;
+    pointer-events: none;
+    width: 67px;
+    text-align: center;
+    
+}
+
+.notification-icon-container:hover .tool-tip {
+    opacity: 0.8;
+    
+}
+
+.notification-count {
+    position: absolute;
+    top: 5px;
+    right: 3px;
+    background-color: rgb(218, 5, 5);
+    color: white;
+    font-family: Roboto, Arial;
+    font-size: 11px;
+    padding: 0px 4px 5px 3px;
+    height: 7px;
+    width: 5px;
+    border-radius: 10px;
+}
+
+.notification-icon-container {
+    position: relative;
+    
+}
+
+.profile-picture2 {
+    height: 30px;
+    width: 30px;
+    border-radius: 15px;
+
+}
+

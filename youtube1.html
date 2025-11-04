@@ -7,92 +7,83 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <style>
-        .thumbnail {
-            width: 100%;
-
-        }
-        .search-bar {
-            width: 100%;
-            height: 30px;
-            margin-bottom: 20px;
-            font-size: 16px;
-            border-radius: 15px;
-            display: block;
-
-        }
+    <link rel="stylesheet" href="styles/video.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/sidebar.css">
 
 
 
-        .video-info-grid {
-            display: grid;
-            grid-template-columns: 70px 1fr;
 
-        }
-        .channel-picture{
-            display: inline-block;
-            width: 50px;
-            vertical-align: top;
-            margin-right: 10px;
-
-        }
-
-        .video-info {
-            display: inline-block;
-            width: 200px;
-            margin-right: 20px;
-
-        }
-
-        .profile-picture {
-            width: 100%;
-            border-radius: 50%;
-
-        }
-
-        .video-title {
-            margin-top: 0;
-            font-weight: 400;
-            font-size: 14px;
-        }
-
-        .thumbnail-row {
-            margin-bottom: 10px;
-        }
-
-        p {
-            font-family: Roboto, Arial;
-        }
-
-        .video-author {
-            font: 100% Roboto, Arial;
-            color: rgb(96, 96, 96);
-            margin-bottom: 0;
-        }
-
-        .video-stats {
-            margin-top: 0;
-            color: rgb(96, 96, 96);
-        }
-
-        .video-grid{
-            display: grid;
-            grid-template-columns: 1fr 1fr 1fr;
-            column-gap: 15px;
-            row-gap: 40px
-
-        }
-
-
-    </style>
 </head>
 <body>
-    <input class="search-bar" type="text" placeholder="Search">
+    <header class="header">
+        <div class="left-section"><img class="humberger-menu" src="images/humbergur-menu-svg.png" alt="">
+        <img class="youtube-logo" src="images/youtube-logo-2.png" alt=""></div>
+        <div class="middle-section">
+            <input class="search-bar" type="text" placeholder="Search">
+            <button class="search-button">
+                <img class="search-icon" src="images/search-svg-png.png" alt="">
+                <div class="tool-tip">Search</div>
+            </button>
+            <button class="voice-button">
+                <img class="voice-search-button" src="images/voice-search-4345.png" alt="">
+                <div class="tool-tip">voice search</div>
+            </button>
+            
+        </div>
+        <div class="right-section"> 
+            <!--position relative and put position absolut inside-->
+            <div class="create-icon">
+                <img class="adding-icon" src="images/create-icon.png" alt="">
+                <div class="tool-tip">create</div>
+            </div>
+            <div class="grid">
+                <img class="grid-icon" src="images/grid-icon-17.jpg" alt="">
+                <div class="tool-tip">Items</div>
+            </div>
+                <div class="notification-icon-container">
+                     <img class="notification-icon" src="images/notification-icon.png" alt="">
+                     <div class="notification-count">3</div>
+                     <div class="tool-tip">notifications</div>
+                </div>            
+                <img class="profile-picture2" src="images/profile-picture-2.jpeg" alt="">        
+        </div>
+    </header>
 
-    <div class="video-grid">
+    <nav class="sidebar">
+        <div class="sidebar-link">
+            <img  src="images/home-logo.png" alt="">
+            <div class="image-text"><p>Home</p></div>
+        </div>
+        <div class="sidebar-link">
+            <img src="images/explore-logo.png" alt="">
+            <div ><p>Explore</p></div>
+        </div>
+        <div class="sidebar-link">
+            <img src="images/subscriptions-logo.png" alt="">
+            <div ><p>subscriptions</p></div>
+        </div>
+        <div class="sidebar-link">
+            <img  src="images/videoplayer-logo.png" alt="">
+            <div ><p>Originals</p></div>
+        </div>
+        <div class="sidebar-link">
+            <img  src="images/youtube-music-logo.png" alt="">
+            <div><p>Youtube Music</p></div>
+        </div>
+        <div class="sidebar-link">
+            <img src="images/video-library-logo.png" alt="">
+            <div ><p>Library</p></div>
+        </div>
+    </nav>
+
+    <main>
+    <section class="video-grid">
         <div class="video-preview">
             <div class="thumbnail-row">
-                <img class="thumbnail" src="images/html-css-media3.png" alt="could not load image">
+                <img class="thumbnail" src="images/y-thumbnail-1.jpg" alt="could not load image">
+                <div class="timestamp">1:20:26</div>
             </div>
             <div class="video-info-grid">
                 <div class="channel-picture">
@@ -111,10 +102,11 @@
                 </div>
             </div>
         </div>
-
+        
         <div class="video-preview">
             <div class="thumbnail-row">
-                <img class="thumbnail" src="images/html-css-media4.png" alt="could not load image">
+                <img class="thumbnail" src="images/y-thumbnail-new.jpg" alt="could not load image">
+                <div class="timestamp">30:26</div>
             </div>
             <div class="video-info-grid">
                 <div class="channel-picture">
@@ -122,7 +114,7 @@
                 </div>
                 <div class="video-info">
                     <p class="video-title">
-                        Try not to laugh
+                        Try not to laugh challenge 9
                     </p>
                     <p class="video-author">
                         Morris Boo
@@ -136,7 +128,8 @@
 
         <div class="video-preview">
             <div class="thumbnail-row">
-                <img class="thumbnail" src="images/html-css-media3.png" alt="could not load image">
+                <img class="thumbnail" src="images/y-thumbnail-3.jpg" alt="could not load image">
+                <div class="timestamp">15:26</div>
             </div>
             <div class="video-info-grid">
                 <div class="channel-picture">
@@ -144,7 +137,7 @@
                 </div>
                 <div class="video-info">
                     <p class="video-title">
-                        Exploring the world of mental health \ mental health awareness in local languages
+                        Crazy Tiktoks taken moments before Distater
                     </p>
                     <p class="video-author">
                         jenny wanjiru
@@ -158,7 +151,8 @@
 
         <div class="video-preview">
             <div class="thumbnail-row">
-                <img class="thumbnail" src="images/html-css-media4.png" alt="could not load image">
+                <img class="thumbnail" src="images/y-thumbnail-4.jpg" alt="could not load image">
+                <div class="timestamp">12:26</div>
             </div>
             <div class="video-info-grid">
                 <div class="channel-picture">
@@ -166,7 +160,7 @@
                 </div>
                 <div class="video-info">
                     <p class="video-title">
-                        Try not to laugh
+                        Nobody is coming to save you, save yourself. You are the only one who stays
                     </p>
                     <p class="video-author">
                         Morris Boo
@@ -180,7 +174,8 @@
 
         <div class="video-preview">
             <div class="thumbnail-row">
-                <img class="thumbnail" src="images/html-css-media3.png" alt="could not load image">
+                <img class="thumbnail" src="images/y.jpg" alt="could not load image">
+                <div class="timestamp">5:00</div>
             </div>
             <div class="video-info-grid">
                 <div class="channel-picture">
@@ -188,7 +183,7 @@
                 </div>
                 <div class="video-info">
                     <p class="video-title">
-                        Exploring the world of mental health \ mental health awareness in local languages
+                        pain of success or pain of failuere. Choose? No hard feelings, just the true.
                     </p>
                     <p class="video-author">
                         jenny wanjiru
@@ -202,7 +197,8 @@
 
         <div class="video-preview">
             <div class="thumbnail-row">
-                <img class="thumbnail" src="images/html-css-media4.png" alt="could not load image">
+                <img class="thumbnail" src="images/y-thumbnail-neeeeew.webp" alt="could not load image">
+                <div class="timestamp">10:06</div>
             </div>
             <div class="video-info-grid">
                 <div class="channel-picture">
@@ -221,6 +217,7 @@
                 </div>
             </div>
         </div>
-    </div>
+    </section>
+</main>    
 </body>
 </html>
